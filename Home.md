@@ -15,3 +15,5 @@ Welcome to the Research wiki!
 | グローバル下限(Global Lower Bound) | --- |
 | fixed variables | At each node of the branch and bound tree those with integer value or those with equal lower and upper bound |
 | このノードの最適解答（Best Solution) | --- |
+
+
