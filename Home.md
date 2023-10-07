@@ -16,5 +16,6 @@ Welcome to the Research wiki!
 | fixed variables | At each node of the branch and bound tree those with integer value or those with equal lower and upper bound |
 | このノードの最適解答（Best Solution) | --- |
 
+freq=0.5
 <img width="1023" alt="image" src="https://github.com/Sunry-ai/Research/assets/58518647/3732ec3f-a6f6-4830-90fe-abbd2c691014">
 
