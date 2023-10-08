@@ -47,4 +47,4 @@ easy-sampleフォルダ内の[markshare_4_0]と[gen-ip002]の文書を、Heurist
   
 最初の1000ノードでfreq=3を使用し、このfreqが5になった後、コードの出力により、制定ノードでfreqを変更することに成功した。  
 
-###  Small-sample  
+### Small-sample  
