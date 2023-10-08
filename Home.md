@@ -33,3 +33,5 @@ easy-sampleフォルダ内の[markshare_4_0]と[gen-ip002]の文書を、Heurist
   
 
 **検証結果** 　
+![image](https://github.com/Sunry-ai/Research/assets/58518647/1460bae2-e4b9-44cd-b4fd-b6b5410ce30e)
+![image](https://github.com/Sunry-ai/Research/assets/58518647/b5abb68f-ee04-4815-857e-0ad4828d5d71)
