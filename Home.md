@@ -16,6 +16,6 @@ Welcome to the Research wiki!
 | fixed variables | At each node of the branch and bound tree those with integer value or those with equal lower and upper bound |
 | このノードの最適解答（Best Solution) | --- |
 
-###　Heuristicの有効性
+### Heuristicの有効性
 easy-sampleフォルダ内の[markshare_4_0]と[gen-ip002]の文書を、Heuristicの有効性と、各ノードにおけるHeuristicの使用頻度を変えることに成功したかどうかをテストするためのデータとして使用した。
-####　Heuristicの有効性検証
+#### Heuristicの有効性検証
