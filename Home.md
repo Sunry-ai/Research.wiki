@@ -33,5 +33,9 @@ easy-sampleフォルダ内の[markshare_4_0]と[gen-ip002]の文書を、Heurist
   
 
 **検証結果** 　
-![image](https://github.com/Sunry-ai/Research/assets/58518647/1460bae2-e4b9-44cd-b4fd-b6b5410ce30e)
-![image](https://github.com/Sunry-ai/Research/assets/58518647/b5abb68f-ee04-4815-857e-0ad4828d5d71)
+[markshare_4_0]の実験結果：  
+![image](https://github.com/Sunry-ai/Research/assets/58518647/1460bae2-e4b9-44cd-b4fd-b6b5410ce30e)  
+[gen-ip002]の実験結果：  
+![image](https://github.com/Sunry-ai/Research/assets/58518647/b5abb68f-ee04-4815-857e-0ad4828d5d71)  
+
+通常、整数値が小さいほどヒューリスティックの呼び出し頻度は高くなり、整数値が大きいほどヒューリスティックの呼び出し頻度は低くなる。 ヒューリスティックは、整数計画問題を解く際に、探索時間と探索品質のバランスをとるために使用される。
