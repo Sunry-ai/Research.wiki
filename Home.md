@@ -26,7 +26,7 @@ easy-sampleフォルダ内の[markshare_4_0]と[gen-ip002]の文書を、Heurist
 
   [self.model.setIntParam("heuristics/rins/freq",3)]、これはSCIP(Solving Constraint Integer Programs)モデルのRinsヒューリスティックの頻度を3に設定することを意味します。このコードはSCIPモデルのパラメータを設定することによってRins Heuristicの呼び出し頻度を変更するものです。 freqが小さいほど、より頻繁に実行される。 例えば、freq=1 はHeuristicがノードごとに1回実行されることを意味します。 このコードはSCIPモデルのパラメータを設定することにより、Rins Heuristicの動作を制御する。  
 
-**検証中に使われたコード：**  
+**検証中に使われたコード**  
   
 1.Heuristicの有効性-[test-Heuristics.py]  
 2.Heuristicの使用頻度を変える-[test-Heuristics-freq-change.py]  
