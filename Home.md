@@ -22,9 +22,9 @@ easy-sampleフォルダ内の[markshare_4_0]と[gen-ip002]の文書を、Heurist
 
 **検証中に使われたHeuristicーRINS：**
 
-　　緩和誘導近傍探索 (RINS) は、現在の暫定解の近傍を探索して、新しいより良好な暫定解の発見を試みるHeuristicである。 近傍は、現在の暫定解、および分枝カット・ノードの現在の分数解によって決まる。 近傍は別の MIP (subMIP と呼びます) として定式化および探索される。subMIP の最適化は、探索ツリー内で探索されるノードの数を制限することによって短縮される。
+緩和誘導近傍探索 (RINS) は、現在の暫定解の近傍を探索して、新しいより良好な暫定解の発見を試みるHeuristicである。 近傍は、現在の暫定解、および分枝カット・ノードの現在の分数解によって決まる。 近傍は別の MIP (subMIP と呼びます) として定式化および探索される。subMIP の最適化は、探索ツリー内で探索されるノードの数を制限することによって短縮される。
 
-  [self.model.setIntParam("heuristics/rins/freq",3)]、これはSCIP(Solving Constraint Integer Programs)モデルのRinsヒューリスティックの頻度を3に設定することを意味します。このコードはSCIPモデルのパラメータを設定することによってRins Heuristicの呼び出し頻度を変更するものです。 freqが小さいほど、より頻繁に実行される。 例えば、freq=1 はHeuristicがノードごとに1回実行されることを意味します。 このコードはSCIPモデルのパラメータを設定することにより、Rins Heuristicの動作を制御する。  
+[self.model.setIntParam("heuristics/rins/freq",3)]、これはSCIP(Solving Constraint Integer Programs)モデルのRinsヒューリスティックの頻度を3に設定することを意味します。このコードはSCIPモデルのパラメータを設定することによってRins Heuristicの呼び出し頻度を変更するものです。 freqが小さいほど、より頻繁に実行される。 例えば、freq=1 はHeuristicがノードごとに1回実行されることを意味します。 このコードはSCIPモデルのパラメータを設定することにより、Rins Heuristicの動作を制御する。  
 
 **検証中に使われたコード**  
   
@@ -46,3 +46,5 @@ easy-sampleフォルダ内の[markshare_4_0]と[gen-ip002]の文書を、Heurist
 **検証結果ーHeuristicの使用頻度を変える** 
   
 最初の1000ノードでfreq=3を使用し、このfreqが5になった後、コードの出力により、制定ノードでfreqを変更することに成功した。  
+
+###  Small-sample  
