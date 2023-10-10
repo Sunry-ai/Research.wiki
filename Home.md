@@ -18,7 +18,6 @@ Welcome to the SunRuoyao's Research wiki!
 **Yデータ：各nodeに対して、以下のデータをy-labelとして収集する。**  
 | データ名 Name of data | データの説明 Clarification |
 | --- | --- |  
-| 変数の名前 | --- |  
 | y_label | 1 if a better solution was found with H else 0 |  
 
 ### Heuristicの有効性検証  
