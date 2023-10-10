@@ -1,6 +1,6 @@
-Welcome to the Research wiki!
+Welcome to the SunRuoyao's Research wiki!
 
-## ここでこの研究の目的・手法を説明します。
+### ここでこの研究の目的・手法を説明します。
 
 **データ収集プロセスの手法とアプローチ：私は各複雑な整数解決問題にランダムな乱数random seedを設定し、そのrandom seedに基づいて各ノードをランダムにHeuristic（ヒューリスティック）を使用するかどうかに設定する。Heuristic（ヒューリスティック）を使用したnodeに対して、そのnodeがHeuristic（ヒューリスティック）を使用する場合と使用しない場合のXデータと対応するYラベルを収集する。**
 
