@@ -13,8 +13,12 @@ Welcome to the SunRuoyao's Research wiki!
 | 下限(Lower Bound) | --- |
 | グローバル上限(Global Upper Bound) | --- |
 | グローバル下限(Global Lower Bound) | --- |
-| fixed variables | At each node of the branch and bound tree those with integer value or those with equal lower and upper bound |
-| このノードの最適解答（Best Solution) | --- |
+| 深さ | Retrieve the depth of the current node |
+
+**Yデータ：各nodeに対して、以下のデータをy-labelとして収集する。**  
+| --- | --- |
+| 変数の名前 | --- |
+| y_label| 1 if a better solution was found with H else 0|
 
 ### Heuristicの有効性検証  
 
